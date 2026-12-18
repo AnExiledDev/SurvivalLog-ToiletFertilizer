@@ -4,7 +4,7 @@
 
 - Fixed: if the game loaded its data a second time at start up, the toilet could go back to its normal reward until you changed a setting.
 - The reward is now checked on a new game's first start too.
-- Made for Survival Log 1.1.21671.
+- Made for Survival Log 1.2.24510.
 
 ## 0.2.4
 
