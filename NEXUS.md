@@ -17,7 +17,7 @@ By default nothing changes. The toilet still gives 2 Basic Fertilizer until you 
 [/list]
 Toilet Fertilizer adds nothing to your save and does not edit game files. You can remove it at any time.
 
-Every setting is explained in English and Chinese.
+Every setting is explained in English and Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 [size=5]Known issues[/size]
 Only the toilet's reward changes. Anything else that gives fertilizer works like it normally does.
@@ -27,7 +27,7 @@ Only the toilet's reward changes. Anything else that gives fertilizer works like
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24510. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 or newer. Toilet Fertilizer does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and lets each world keep its own fertilizer and amount.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -70,7 +70,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-ToiletFer
 [/list]
 Toilet Fertilizer 不会往存档里添加任何内容，也不会修改游戏文件，随时可以移除。
 
-每项设置都有中英文说明。
+每项设置都有中英文说明。在 Mod Manager 的「模组」界面，设置支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [size=5]已知问题[/size]
 只改马桶给的肥料。其他给肥料的地方都照常。
@@ -79,7 +79,7 @@ Toilet Fertilizer 不会往存档里添加任何内容，也不会修改游戏�
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.2.24510。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24806。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面修改的设置无需重启游戏即可生效，还让每个存档可以有自己的肥料种类和数量。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]

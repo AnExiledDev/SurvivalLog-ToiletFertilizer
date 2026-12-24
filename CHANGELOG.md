@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.6
+
+- The settings are now in Korean, Japanese, Russian and French too. These are machine translations. They need Exiled's Toolkit 0.47.0 or later.
+- Made for Survival Log 1.2.24806.
+
 ## 0.2.5
 
 - Fixed: if the game loaded its data a second time at start up, the toilet could go back to its normal reward until you changed a setting.

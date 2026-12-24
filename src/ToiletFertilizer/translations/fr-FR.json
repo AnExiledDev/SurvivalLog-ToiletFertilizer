@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "ToiletFertilizer.about.Name": {
+      "en": "Toilet Fertilizer",
+      "zh": "马桶肥料",
+      "text": "Toilet Fertilizer"
+    },
+    "ToiletFertilizer.about.Description": {
+      "en": "Choose which fertilizer the toilet gives and how many. By default it gives 2 Basic Fertilizer, the same as without the mod.",
+      "zh": "选择马桶给哪种肥料、给多少个。默认给 2 个基础肥料，和不装模组时一样。",
+      "text": "Choisissez quel engrais donnent les toilettes et en quelle quantité. Par défaut, elles donnent 2 engrais de base, comme sans le mod."
+    },
+    "ToiletFertilizer.config.Reward.Fertilizer": {
+      "en": "Which fertilizer the toilet gives: Basic, Compound or PremiumOrganic (Premium Organic Fertilizer, the best one). Without the mod the toilet gives Basic.",
+      "zh": "马桶给哪种肥料：Basic（基础肥料）、Compound（复合肥料）或 PremiumOrganic（高级有机肥料，效果最好）。不装模组时马桶给 Basic。",
+      "text": "L'engrais que donnent les toilettes : Basic (engrais de base), Compound (engrais composé) ou PremiumOrganic (engrais organique supérieur, le meilleur). Sans le mod, les toilettes donnent Basic."
+    },
+    "ToiletFertilizer.config.Reward.Amount": {
+      "en": "How much fertilizer each toilet use gives. Without the mod the toilet gives 2.",
+      "zh": "每次上厕所给几个肥料。不装模组时马桶给 2 个。",
+      "text": "Quantité d'engrais obtenue à chaque passage aux toilettes. Sans le mod, les toilettes en donnent 2."
+    }
+  }
+}

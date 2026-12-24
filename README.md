@@ -10,7 +10,7 @@ Choose which fertilizer the toilet gives and how many. By default nothing change
 
 Toilet Fertilizer adds nothing to your save and does not edit game files. You can remove it at any time, and the toilet goes back to 2 Basic Fertilizer the next time you start the game.
 
-Every config setting is explained in English and Simplified Chinese.
+Every config setting is explained in English and Simplified Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## How it works
 
@@ -23,7 +23,7 @@ In the game's data, the toilet, research and one item all give the same 2 Basic 
 
 ## Requirements
 
-- Survival Log 1.2.24510. The mod is built for this version, and a game update can break it until the mod is updated.
+- Survival Log 1.2.24806. The mod is built for this version, and a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Toilet Fertilizer does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and lets each world keep its own `Fertilizer` and `Amount`.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
