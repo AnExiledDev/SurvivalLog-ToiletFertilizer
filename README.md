@@ -10,7 +10,7 @@ Choose which fertilizer the toilet gives and how many. By default nothing change
 
 Toilet Fertilizer adds nothing to your save and does not edit game files. You can remove it at any time, and the toilet goes back to 2 Basic Fertilizer the next time you start the game.
 
-Every config setting is explained in English and Simplified Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
+Every config setting is explained in English and Simplified Chinese. On Mod Manager's Mods screen, the settings show in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## How it works
 
@@ -48,7 +48,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.toiletfertilizer.cfg`, crea
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Toilet Fertilizer 0.2.6 started`. Once a game has loaded, a line starting with `the toilet now gives` shows which fertilizer the toilet gives and how many. When everything worked, it ends with `2 of 2 toilet effects use it`.
+Check `BepInEx\LogOutput.log` for `===== Toilet Fertilizer 0.2.7 started`. Once a game has loaded, a line starting with `the toilet now gives` shows which fertilizer the toilet gives and how many. When everything worked, it ends with `2 of 2 toilet effects use it`.
 
 ## Feedback and bug reports
 
